@@ -71,6 +71,33 @@ Wichtig: Spielt der Clip wieder in den Kapitän, dann mit **ARP OFF** – sonst 
 noch einmal. Die CUTOFF- und MOD-Spur lassen sich als Noten nicht abbilden; wer genau diese Filterbewegung
 braucht, lässt den Arp laufen und nutzt den Clip zum Weiterbearbeiten der Linie.
 
+## Soundbank „Kapitaen 99 Sounds“
+
+Im Ordner `Soundbanks` liegt `Kapitaen 99 Sounds.kap1506bank`: oben rechts **SOUNDBANKS > LOAD BANK** (oder die Datei
+ins Fenster ziehen). 62 Sounds bringen ein Arp-Muster mit – **eine Taste halten**. Die Bank nutzt jede Möglichkeit des
+Kapitän mindestens einmal: alle Wellenformen beider Oszillatoren, alle Sub-Typen, Unison 1–4, alle Filtertypen, alle
+LFO-Formen und -Notenwerte, MONO/LEGATO/POLY, alle Effekte (Delay mit jedem Notenwert, frei und Ping-Pong),
+alle Arp-Modi, Raster, Schrittzahlen, Oktaven und alle sieben Mod-Ziele sowie Ratchet, Slide, Tie, Chance, Swing und Latch.
+Einzige Ausnahme ist die Oktavlage 32': sie klingt erst, wenn man hoch auf der Tastatur spielt, und taugt deshalb
+nicht für einen Werks-Bass. Alle 99 Sounds sind mit der echten Klangerzeugung geprüft (keine Übersteuerung,
+keine hängenden Noten, Lautstärke innerhalb von knapp 5 dB).
+
+* **Pluck:** Pluck Outrun, Pluck Night Grid, Pluck Neon Octave, Pluck Glass Edge, Pluck Funk Machine, Pluck Gallop, Pluck Short Fuse, Pluck Velocity Wave, Pluck Swing Coast, Pluck Triplet Cruise, Pluck Random Lights
+* **Sub:** Sub Neon Floor, Sub Pure Sine, Sub Deep Two, Sub Square Floor, Sub Offbeat, Sub Low Octave, Sub Eighths, Sub Breath
+* **Fat:** Fat Midnight, Fat Turbo 16, Fat Unison Stack, Fat Brass Bass, Fat 16 Foot Wall, Fat Pairs, Fat Three Step, Fat Updown Chase, Fat Slow Filter, Fat Down Runner
+* **Pulse:** Pulse Cruiser, Pulse Arcade, Pulse Narrow Bite, Pulse PW Sequence, Pulse Cop Show, Pulse Munich, Pulse Square Chord, Pulse Sample Hold, Pulse 4 Foot Ping
+* **Sync:** Sync Laser Grid, Sync Sweep LFO, Sync Octave Pedal, Sync Metal Line, Sync Hard Run, Sync Chord Stab, Sync Phase Shift
+* **Acid:** Acid Square Squelch, Acid Resonance Ride, Acid Decay Lane, Acid Tie Walker, Acid Hard Clip, Acid Chance Line, Acid Ladder 12
+* **Reese:** Reese Wide Four, Reese Duo, Reese Throw, Reese Flanged, Reese Wobble, Reese Neon Chance, Reese Drift
+* **Hollow:** Hollow Tube, Hollow Velvet, Hollow Bounce, Hollow Smooth Line, Hollow High Pass
+* **Dark:** Dark Pulse Line, Dark Fold, Dark Hard Clip, Dark Industrial, Dark Sub Distort, Dark Tremor, Dark Gallop Fold
+* **Mod:** Mod Vibrato Bass, Mod Midnight Throw, Mod Sub Pump, Mod Phaser Drift, Mod Jet Flanger, Mod Ratchet Storm, Mod Free Delay, Mod 32nd Rush
+* **Poly:** Poly Stack, Poly Stab 80s, Poly Pluck Keys, Poly Soft Pad Bass
+* **Glide:** Glide Lead Bass, Glide Sunset Line, Glide Portamento, Glide Slide Funk, Glide Falling Line, Glide Octave Leap, Glide Bend Wide, Glide Tie Groove, Glide Quarter Pulse
+* **Extra:** Extra Triangle Bass, Extra Sine Stack, Extra Noise Hit, Extra Latch Pedal, Extra Free Tempo, Extra 4 Octave Run, Extra Big Reverb
+
+Die Bank wird mit `tools/make_bank.cpp` erzeugt (`g++ -std=c++17 tools/make_bank.cpp -o make_bank` und dann `make_bank "Kapitaen 99 Sounds.kap1506bank"`).
+
 ## Zufall
 
 * **RANDOM SOUND** – neuer Klang, das Arp-Muster bleibt. Gewürfelt wird nicht blind, sondern zuerst ein Bass-Typ
